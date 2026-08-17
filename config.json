@@ -1,0 +1,9 @@
+{
+  "apiservice_host": "http://172.8.199.18:6792/api",
+  "configservice_host": "ws://172.8.199.18:6792/config",
+  "loginservice_host": "ws://172.8.199.18:6792/login?auth=AccountPassword&displayname=Dawnofthed",
+  "matchingservice_host": "ws://172.8.199.18:6792/matching",
+  "serverdb_host": "ws://172.8.199.18:6792/serverdb",
+  "transactionservice_host": "ws://172.8.199.18:6792/transaction",
+  "publisher_lock": "rad15_live"
+}
